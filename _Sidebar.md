@@ -1,5 +1,5 @@
 * [Title](https://github.com/woannaju/cs329e-idb/wiki)
-* Introduction
+* [Introduction](https://github.com/woannaju/cs329e-idb/wiki/Introduction)
      * Pillars
-* Hosting
+* [Hosting](https://github.com/woannaju/cs329e-idb/wiki/Hosting)
 * Tools
