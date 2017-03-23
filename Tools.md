@@ -1,1 +1,1 @@
-As of Phase 1, no external tools were used in the creation of this website. All .css and .html pages were made by the team with the assistance of various text editors (Ex: Atom, Sublime text, Notepad++).
+As of Phase 1, no external tools were used in the creation of this website. All .css and .html pages were made by the team with the assistance of various text editors (Ex: [Atom](https://atom.io/), [Sublime Text](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/)).
