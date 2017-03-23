@@ -4,3 +4,6 @@ To get started, first make a new repository on your GitHub account and title it:
 
 ### Using a URL Address other than http://_username_.github.io
 To use a web address other than http://_username_.github.io, additional steps must be taken. In this case, usaparks.me was registered using [NameCheap](nc.me). After getting a domain name, type the URL address into the CNAME file already in the website repository. After adding, committing, and pushing the repository with the edited CNAME file, check to see if the website is working by navigating to the URL address provided by [NameCheap](nc.me). If it is not working, navigate to the dashboard of your [NameCheap](nc.me) account. Hover over the house icon of the domain name in the CNAME file and click it. Then check if the if there are 3 existing records in there. If there is not, click "add New Record" and select A Record from the list. Enter @ for the host field and 192.30.252.153 for the IP Address field. Repeat but using 192.30.252.154 for the IP Address. Finally, add a new record but choose CNAME Record. Enter www as the Host and use _username_.github.io. as the IP Address (where _username_ is your username). Make sure to include the period. Save and check if the website URL Address is working (it should be).
+
+
+_Procedure above was used for creation of usaparks.me_
