@@ -12,3 +12,4 @@
 * Neil Desai:
     - Hello, my name is Neil and I am a junior at The University of Texas at Austin. I'm studying Mechanical Engineering while pursuing a certification in Elements of Computing. I was born and raised in Houston, Texas and enjoy playing basketball, hiking, and traveling. My main responsibilities is to maintain the Parks model page and the individual Parks attribute pages.
 * Cody Villarreal
+   -Hello! My name is Cody and I am a senior at The University of Texas at Austin. I'm majoring Biochemistry and getting a certificate in Computer Science. I was born here in San Marcos, Texas and never want to leave central Texas. My main responsibilities is to maintain the integrity of the park pages and provide users with basic park information.
