@@ -12,4 +12,4 @@ The 3 Main Pillars are State, Park, and Type of Park. Each pillar is sorted and 
 
 ***
 
-![Heirarchy](https://github.com/Kyrucho/Kyrucho-PublicRepo/blob/master/chart.PNG)
+![Heirarchy](https://github.com/Kyrucho/Kyrucho-PublicRepo/blob/master/chart.png)
