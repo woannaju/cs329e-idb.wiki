@@ -9,3 +9,5 @@ To use a web address other than http://_username_.github.io, additional steps mu
 
 
 _Procedure above was used for creation of usaparks.me_
+
+# Setting Up on Digital Ocean
