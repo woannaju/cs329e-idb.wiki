@@ -3,4 +3,4 @@
      * [Pillars](https://github.com/woannaju/cs329e-idb/wiki/Pillars)
 * [Hosting](https://github.com/woannaju/cs329e-idb/wiki/Hosting)
 * [Tools](https://github.com/woannaju/cs329e-idb/wiki/Tools)
-* [Planning Poker]
+* [Planning Poker](https://github.com/woannaju/cs329e-idb/wiki/Planning-Poker)
